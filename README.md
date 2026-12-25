@@ -17,3 +17,6 @@ Here are some ideas to get you started:
 ## Certifications & Badges
 
 - **Data Analytics Essentials** — Cisco Networking Academy ([Verify](https://www.credly.com/badges/ba4c4d1a-12fb-4fec-bb0b-078a18defa18/public_url))
+<a href="https://www.credly.com/badges/ba4c4d1a-12fb-4fec-bb0b-078a18defa18/public_url">
+  <img src="data-analytics-essentials.png" alt="Data Analytics Essentials" width="140" />
+</a>
