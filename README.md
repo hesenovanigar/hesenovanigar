@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## Certifications & Badges
+
+- **Data Analytics Essentials** — Cisco Networking Academy ([Verify](https://www.credly.com/badges/ba4c4d1a-12fb-4fec-bb0b-078a18defa18/public_url))
